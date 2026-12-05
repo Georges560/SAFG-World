@@ -1,0 +1,12 @@
+{
+  "target": "skin",
+  "model": 45,
+  "kind": "livery",
+  "github": "https://github.com/InfinityPR/SAFG-World/pull/123",
+  "textures": [
+    "hmybe"
+  ],
+  "fx": "king-split.fx",
+  "image": "king-atlas.png",
+  "uniform": "gTexture"
+}

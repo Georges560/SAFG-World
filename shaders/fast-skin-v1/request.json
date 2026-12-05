@@ -1,0 +1,11 @@
+{
+  "organization": "FAST",
+  "target": "skin",
+  "kind": "livery",
+  "model": 285,
+  "github": "https://github.com/InfinityPR/SAFG-World/pull/46",
+  "textures": [
+    "swat"
+  ],
+  "image": "skin_1.png"
+}
