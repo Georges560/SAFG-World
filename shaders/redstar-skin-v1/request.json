@@ -1,0 +1,9 @@
+{
+  "target": "skin",
+  "model": 49,
+  "kind": "livery",
+  "github": "https://github.com/InfinityPR/SAFG-World/pull/56",
+  "textures": ["OMOkung"],
+  "image": "redstar49.png",
+  "uniform": "gTexture"
+}
